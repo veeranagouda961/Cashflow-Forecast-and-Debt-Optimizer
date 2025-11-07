@@ -1,0 +1,1 @@
+Cashflow-Forecast-and-Debt-Optimizer — An AI-powered financial analytics tool that predicts future cash flows, identifies potential debt risks, and provides intelligent optimization strategies for better financial planning and stability.
